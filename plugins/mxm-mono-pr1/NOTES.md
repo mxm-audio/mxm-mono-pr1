@@ -3,9 +3,6 @@
 The detail behind this folder's AGENTS.md: history, measurements, rationale and worked examples.
 AGENTS.md is the contract; this file is the reference it links to.
 
-*Since the split (2026-10-06):* the `plans/` cited below are the design history, in the private
-archive.
-
 ## Permanent public surface
 
 - **The LFO rate has the collection's one tempo sync** (`lfo_sync`;

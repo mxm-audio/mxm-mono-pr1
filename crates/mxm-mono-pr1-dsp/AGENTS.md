@@ -12,10 +12,10 @@ input. Fidelity requires a manual hardware/listening comparison; none is claimed
 
 **Modulation is the collection's shared any-to-any routing**
 (mxm-kit's [`crates/mxm-modulation`](https://github.com/mxm-audio/mxm-kit/blob/main/crates/mxm-modulation/AGENTS.md)), declared for this machine in `routing.rs`.
-The hardware's Direct/Wheel buses are retired into it under `plans/plan-mxm-mono-pr1-modulation.md`
-(in the private archive): the summing stage survives as a summing module, the wheel stage as a
-**multiplier module**, and every destination switch as a route's presence. Fourteen sources by nine
-targets. The rationale, history and measurements behind the rules below are in [NOTES.md](NOTES.md).
+The hardware's Direct/Wheel buses are retired into it: the summing stage survives as a summing
+module, the wheel stage as a **multiplier module**, and every destination switch as a route's
+presence. Fourteen sources by nine targets. The rationale, history and measurements behind the
+rules below are in [NOTES.md](NOTES.md).
 
 # Ownership
 

@@ -3,8 +3,7 @@
 The detail behind this folder's AGENTS.md: history, measurements, rationale and worked examples.
 AGENTS.md is the contract; this file is the reference it links to.
 
-*Since the split (2026-10-06):* the `plans/` cited below are the design history, in the private
-archive, and `crates/mxm-modulation` is mxm-kit's.
+*Since the split (2026-10-06):* `crates/mxm-modulation` is mxm-kit's.
 
 ## The control network: why it is ordered and armed as it is
 
